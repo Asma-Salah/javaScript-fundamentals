@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body text-align="center">
+    <p>Click the button</p>
+    <input type="button" onclick="hello()" value="click me" />
+    <form method="POST" action="t.cgi" onsubmit="return validation()">
+      <input type="submit" onclick="validation()" value="submit" />
+    </form>
+
+    <script>
+      document.write("Book name is:" + book.subject + "<br />");
+      document.write(`Book author is: ${book.author}`);
+    </script>
+    <script>
+      function hello() {
+        alert("hello world!");
+      }
+
+      function validation() {
+        return confirm("are you sure you want to submit");
+      }
+
+      let book = new Object(); //create the object
+      book.subject = "pearl"; //Assign properties to the object
+      book.author = "mohtashim";
+    </script>
+  </body>
+</html>

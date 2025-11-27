@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User-defined-objects</title>
+  </head>
+  <body>
+    <script>
+      function Book(title, author) {
+        this.title = title;
+        this.author = author;
+      }
+    </script>
+    <script>
+      let myBook = new Book("pearl", "mohtashim");
+      document.write("Book title is:" + myBook.title + "<br>");
+      document.write("Book author is:" + myBook.author + "<br>");
+    </script>
+  </body>
+</html>

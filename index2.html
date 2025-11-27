@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input id="myId" type="text"></input>
+      <button onClick="console.log(document.getElementById('myId').value)">Get Text</button>
+
+
+<script> 
+
+
+
+//     alert("Hello, World!")
+//     window.alert("Hello, World! for the second time");
+//     alert(4 * 7);
+//     alert(true);
+//     alert("text 1", "text 2"); 
+
+// let decision = confirm("Is it OK?");
+// console.log(decision);
+
+
+// let remove = confirm("Remove all data?");
+// let message = remove ? "Deleting Data" : "Cancelled"
+// console.log(message);
+
+// let name = window.prompt("What is your name?", "John Doe");
+// name = name ? name : "anonymous";
+// let age = prompt("Hello " + name + " how old are you?");
+// alert(name + " is " + age + " years old");
+
+// let height = parseInt(prompt("Enter height:"))
+// let width = parseInt(prompt("Enter weight:"))
+
+// length = parseInt(prompt("Enter length:"))
+// let volume = parseInt(prompt("The volume is:", height * width * length))
+// volume = volume ? volume: "invalid volume" 
+// alert("The volume is:" +volume)
+let test = prompt("Hello", "World");
+let gate = prompt("Choose gate: a, b, or c");
+let win = false;
+ 
+switch (gate) {
+    case "a":
+        alert("Gate A: empty");
+        break;
+    case "b":
+        alert("Gate B: main prize");
+        win = true;
+        break;
+    case "c":
+        alert("Gate C: empty");
+        break;
+    default:
+        alert("No gate " + String(gate));
+}
+ 
+if (win) {
+    alert("Winner!");
+}
+
+
+let number = prompt("Enter a random number");
+let message = (number > 90 && number < 110) ? "Bingo!": "Miss";
+alert(message);
+</script>
+<script src="loops.js"></script>
+   <!-- <script src="obj.js"></script> -->
+</body>
+</html>
